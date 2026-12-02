@@ -3,7 +3,7 @@ import streamlit as st
 import plotly.express as px
 
 # 데이터 불러오기
-df = pd.read_csv("/content/drive/MyDrive/엔지니어링_데이터 분석/date/motor_analysis_result.csv")
+df = pd.read_csv("motor_analysis_result.csv")
 
 # 컬럼명 변경
 df = df.rename(columns={
